@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 220" fill="none">
+  <defs>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5E7B8"/>
+      <stop offset="45%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9C7A1E"/>
+    </linearGradient>
+  </defs>
+  <!-- halo -->
+  <circle cx="100" cy="70" r="52" stroke="url(#goldGrad)" stroke-width="2" opacity="0.55"/>
+  <!-- crown -->
+  <path d="M70 32 Q100 4 130 32 Q120 20 100 22 Q80 20 70 32 Z" fill="url(#goldGrad)"/>
+  <circle cx="100" cy="16" r="6" fill="url(#goldGrad)"/>
+  <!-- ears -->
+  <path d="M55 62 Q30 55 32 90 Q34 112 60 106 Q45 90 50 70 Z" fill="url(#goldGrad)"/>
+  <path d="M145 62 Q170 55 168 90 Q166 112 140 106 Q155 90 150 70 Z" fill="url(#goldGrad)"/>
+  <!-- head -->
+  <ellipse cx="100" cy="80" rx="42" ry="40" fill="url(#goldGrad)"/>
+  <!-- trunk -->
+  <path d="M92 100 Q84 130 96 150 Q104 164 92 172 Q104 178 112 164" stroke="#7B1E3A" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="86" cy="76" r="4" fill="#4A0E1F"/>
+  <circle cx="114" cy="76" r="4" fill="#4A0E1F"/>
+  <!-- belly -->
+  <ellipse cx="100" cy="150" rx="34" ry="30" fill="url(#goldGrad)"/>
+  <circle cx="100" cy="150" r="4" fill="#4A0E1F"/>
+  <!-- tusk -->
+  <path d="M112 96 Q120 100 116 108" stroke="#FFF8F0" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- lotus base -->
+  <path d="M60 196 Q100 214 140 196 Q100 224 60 196 Z" fill="url(#goldGrad)" opacity="0.85"/>
+</svg>

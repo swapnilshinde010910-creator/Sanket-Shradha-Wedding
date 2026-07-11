@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>संकेत ❤ श्रद्धा | विवाह निमंत्रण</title>
+<meta name="description" content="संकेत आणि श्रद्धा यांच्या शुभविवाह सोहळ्यासाठी सप्रेम निमंत्रण — २४ जुलै २०२६, इंद्रप्रस्थ लॉन्स, संगमनेर.">
+<link rel="icon" type="image/png" href="icons/favicon.png">
+
+<!-- Google Fonts: Tiro Devanagari Marathi + Noto Serif Devanagari fallback -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Marathi:ital@0;1&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+<!-- Font Awesome -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<!-- AOS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+<!-- Swiper -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.1.4/swiper-bundle.min.css" rel="stylesheet">
+
+<!-- Site styles -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= SECTION 1: LOADING / WELCOME SCREEN ================= -->
+<div id="loader" class="loader-screen">
+  <div class="loader-sparkle-field" id="loaderSparkles"></div>
+  <div class="loader-content">
+    <img src="icons/ganeshareal.png.png" alt="श्री गणेशाय नमः" class="ganesha-glow" id="ganeshaIcon">
+    <p class="loader-shloka">॥ श्री गणेशाय नमः ॥</p>
+    <div class="loader-divider"><img src="icons/temple-arch.svg" alt=""></div>
+    <h1 class="loader-names">संकेत <span class="heart-beat">❤</span> श्रद्धा</h1>
+    <p class="loader-date">२४ जुलै २०२६</p>
+    <button id="openInviteBtn" class="btn-golden ripple-btn">
+      <span>निमंत्रण उघडा</span>
+      <i class="fa-solid fa-angles-right"></i>
+    </button>
+  </div>
+</div>
+
+<!-- ================= FLOATING PETALS / SPARKLES CANVAS (GLOBAL) ================= -->
+<div id="petalField" class="petal-field" aria-hidden="true"></div>
+
+<!-- ================= FLOATING MUSIC CONTROL ================= -->
+<button id="musicToggle" class="music-fab" aria-label="संगीत सुरू/बंद करा">
+  <i class="fa-solid fa-music"></i>
+</button>
+<audio id="bgMusic" src="assets/music/dhaga.mp3" loop preload="auto"></audio>
+
+<!-- ================= MAIN SITE (hidden until loader opens) ================= -->
+<div id="mainSite" class="main-site">
+
+  <!-- NAV SCROLL PROGRESS -->
+  <div class="scroll-progress"><div id="scrollBar" class="scroll-bar"></div></div>
+
+  <!-- ================= SECTION 2: HERO ================= -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-glow"></div>
+    <div class="hero-frame" data-aos="zoom-in" data-aos-duration="1200">
+      <div class="hero-photo-wrap">
+        <img src="images/photo1.jpg.jpg" alt="संकेत आणि श्रद्धा" class="hero-photo">
+        <div class="hero-photo-border"></div>
+      </div>
+    </div>
+    <div class="hero-text" data-aos="fade-up" data-aos-delay="300">
+      <p class="eyebrow-gold">॥ शुभविवाह सोहळा ॥</p>
+      <h1 class="hero-names">
+        <span class="name-groom">संकेत</span>
+        <span class="name-bride">श्रद्धा</span>
+      </h1>
+      <p class="hero-date"><i class="fa-solid fa-gem"></i> २४ जुलै २०२६ <i class="fa-solid fa-gem"></i></p>
+    </div>
+    <div class="scroll-indicator" data-aos="fade-in" data-aos-delay="800">
+      <span>खाली सरका</span>
+      <i class="fa-solid fa-chevron-down bounce"></i>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 3: TRADITIONAL INVITATION ================= -->
+  <section id="invitation" class="invitation-section">
+    <div class="container">
+      <div class="section-divider" data-aos="fade-in"><img src="icons/temple-arch.svg" alt=""></div>
+      <p class="eyebrow-gold text-center" data-aos="fade-up">॥ श्री गणेशाय नमः ॥</p>
+      <div class="invitation-card glass-card" data-aos="fade-up" data-aos-delay="150">
+        <p class="invitation-text">
+          स्वर्गीय आशीर्वादाने आणि दोन्ही परिवारांच्या सप्रेम संमतीने, आमच्या घरी आनंदाचा सोहळा साजरा होत आहे.
+          अनेक जन्मांच्या पुण्याईने जुळलेले हे नाते, आता विवाहबंधनात रूपांतरित होत आहे.
+          आपल्या उपस्थितीने आणि शुभाशीर्वादाने या मंगल प्रसंगाची शोभा वाढवावी, ही नम्र विनंती.
+        </p>
+        <p class="invitation-subtext">
+          वधू-वरांना आशीर्वाद देण्यासाठी आणि या आनंदी क्षणांचे साक्षीदार होण्यासाठी
+          आपणा सर्वांना सहपरिवार सादर निमंत्रण.
+        </p>
+        <div class="invitation-om">ॐ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 4: BRIDE & GROOM ================= -->
+  <section id="couple" class="couple-section">
+    <div class="container">
+      <p class="eyebrow-gold text-center" data-aos="fade-up">वधू-वर परिचय</p>
+      <h2 class="section-title text-center" data-aos="fade-up">आमचे नाते</h2>
+      <div class="row g-4 justify-content-center couple-row">
+        <div class="col-lg-5 col-md-6" data-aos="fade-right" data-aos-delay="100">
+          <div class="luxury-card">
+            <img src="icons/mandala-corner.svg" class="card-corner corner-tl" alt="">
+            <div class="couple-photo-frame">
+              <img src="images/couple.jpg.jpg" alt="संकेत कल्याण लंगोरे" class="couple-photo">
+            </div>
+            <p class="couple-label">वर</p>
+            <h3 class="couple-name">संकेत कल्याण लंगोरे</h3>
+            <div class="mini-divider"></div>
+          </div>
+        </div>
+        <div class="col-lg-5 col-md-6" data-aos="fade-left" data-aos-delay="200">
+          <div class="luxury-card">
+            <img src="icons/mandala-corner.svg" class="card-corner corner-tl" alt="">
+            <div class="couple-photo-frame">
+              <img src="images/photo2.jpg.jpg" alt="श्रद्धा पांडुरंग पायगुडे" class="couple-photo">
+            </div>
+            <p class="couple-label">वधू</p>
+            <h3 class="couple-name">श्रद्धा पांडुरंग पायगुडे</h3>
+            <div class="mini-divider"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 5: PARENTS ================= -->
+  <section id="parents" class="parents-section">
+    <div class="container">
+      <p class="eyebrow-gold text-center" data-aos="fade-up">कुटुंब परिचय</p>
+      <h2 class="section-title text-center" data-aos="fade-up">आई-वडील</h2>
+      <div class="row g-4 justify-content-center">
+        <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="parents-card glass-card">
+            <h4 class="parents-side"><i class="fa-solid fa-people-roof"></i> वर पक्ष</h4>
+            <div class="parent-row">
+              <span class="parent-label">वडील</span>
+              <span class="parent-name">कल्याण रत्नाकर लंगोरे</span>
+            </div>
+            <div class="parent-row">
+              <span class="parent-label">आई</span>
+              <span class="parent-name">वैशाली कल्याण लंगोरे</span>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-5 col-md-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="parents-card glass-card">
+            <h4 class="parents-side"><i class="fa-solid fa-people-roof"></i> वधू पक्ष</h4>
+            <div class="parent-row">
+              <span class="parent-label">वडील</span>
+              <span class="parent-name">पांडुरंग साहेबराव पायगुडे</span>
+            </div>
+            <div class="parent-row">
+              <span class="parent-label">आई</span>
+              <span class="parent-name">दिपाली पांडुरंग पायगुडे</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 6: COUNTDOWN ================= -->
+  <section id="countdown" class="countdown-section">
+    <div class="container text-center">
+      <p class="eyebrow-gold" data-aos="fade-up">मंगल क्षणांची प्रतीक्षा</p>
+      <h2 class="section-title" data-aos="fade-up">विवाहासाठी उरलेला वेळ</h2>
+      <div class="countdown-grid" data-aos="zoom-in" data-aos-delay="150">
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-days">00</span>
+          <span class="countdown-label">दिवस</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-hours">00</span>
+          <span class="countdown-label">तास</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-minutes">00</span>
+          <span class="countdown-label">मिनिटे</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-num" id="cd-seconds">00</span>
+          <span class="countdown-label">सेकंद</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 7: EVENTS TIMELINE ================= -->
+  <section id="events" class="events-section">
+    <div class="container">
+      <p class="eyebrow-gold text-center" data-aos="fade-up">कार्यक्रम पत्रिका</p>
+      <h2 class="section-title text-center" data-aos="fade-up">विवाह सोहळ्याचे कार्यक्रम</h2>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-icon">💍</div>
+          <div class="timeline-content glass-card">
+            <h4>साखरपुडा</h4>
+            <p><i class="fa-solid fa-calendar-days"></i> २३ जुलै २०२६</p>
+            <p><i class="fa-solid fa-clock"></i> सायं. ४:०० वा.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-left">
+          <div class="timeline-icon">🌼</div>
+          <div class="timeline-content glass-card">
+            <h4>हळद समारंभ</h4>
+            <p><i class="fa-solid fa-calendar-days"></i> २३ जुलै २०२६</p>
+            <p><i class="fa-solid fa-clock"></i> सायं. ६:०० वा.</p>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-right">
+          <div class="timeline-icon">💒</div>
+          <div class="timeline-content glass-card">
+            <h4>शुभविवाह</h4>
+            <p><i class="fa-solid fa-calendar-days"></i> २४ जुलै २०२६</p>
+            <p><i class="fa-solid fa-clock"></i> दु. २:५५ वा.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 8: PHOTO GALLERY ================= -->
+  <section id="gallery" class="gallery-section">
+    <div class="container">
+      <p class="eyebrow-gold text-center" data-aos="fade-up">आठवणींचा खजिना</p>
+      <h2 class="section-title text-center" data-aos="fade-up">फोटो गॅलरी</h2>
+
+      
+
+      <div class="gallery-grid" data-aos="fade-up" data-aos-delay="150">
+        <div class="gallery-grid-item"><img src="images/photo1.jpg.jpg" alt="फोटो १" loading="lazy" class="gallery-img" data-full="images/photo1.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/photo2.jpg.jpg" alt="फोटो २" loading="lazy" class="gallery-img" data-full="images/photo2.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/photo3.jpg.jpg" alt="फोटो ३" loading="lazy" class="gallery-img" data-full="images/photo3.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/photo4.jpg.jpg" alt="फोटो ४" loading="lazy" class="gallery-img" data-full="images/photo4.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/photo5.jpg.jpg" alt="फोटो ५" loading="lazy" class="gallery-img" data-full="images/photo5.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/photo6.jpg.jpg" alt="फोटो ६" loading="lazy" class="gallery-img" data-full="images/photo6.jpg"></div>
+        <div class="gallery-grid-item"><img src="images/couple.jpg.jpg" alt="फोटो ७" loading="lazy" class="gallery-img" data-full="images/photo7.jpg"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox">
+    <button id="lightboxClose" class="lightbox-close" aria-label="बंद करा"><i class="fa-solid fa-xmark"></i></button>
+    <img id="lightboxImg" src="" alt="फोटो">
+  </div>
+
+  <!-- ================= SECTION 9: VENUE ================= -->
+  <section id="venue" class="venue-section">
+    <div class="container text-center">
+      <p class="eyebrow-gold" data-aos="fade-up">स्थळ</p>
+      <h2 class="section-title" data-aos="fade-up">विवाह स्थळ</h2>
+      <div class="venue-card glass-card" data-aos="zoom-in" data-aos-delay="100">
+        <i class="fa-solid fa-landmark-dome venue-icon"></i>
+        <h3>इंद्रप्रस्थ लॉन्स</h3>
+        <p>अकोले रोड, संगमनेर</p>
+        <a href="https://maps.app.goo.gl/3K9R2mw3bs6qxVRB6?g_st=ac" target="_blank" rel="noopener" class="btn-golden ripple-btn">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Google Maps वर पहा</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 10: CONTACT ================= -->
+  <section id="contact" class="contact-section">
+    <div class="container text-center">
+      <p class="eyebrow-gold" data-aos="fade-up">संपर्क</p>
+      <h2 class="section-title" data-aos="fade-up">आमच्याशी संपर्क साधा</h2>
+      <div class="contact-card glass-card" data-aos="fade-up" data-aos-delay="100">
+        <p class="contact-number"><i class="fa-solid fa-phone"></i> ९९६०४३५७५१</p>
+        <div class="contact-btns">
+          <a href="tel:9960435751" class="btn-golden ripple-btn"><i class="fa-solid fa-phone"></i><span>कॉल करा</span></a>
+          <a href="https://wa.me/919960435751" target="_blank" rel="noopener" class="btn-whatsapp ripple-btn"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SECTION 12: FOOTER ================= -->
+  <footer class="footer-section">
+    <div class="container text-center">
+      <div class="footer-divider"><img src="icons/temple-arch.svg" alt=""></div>
+      <p class="footer-om">ॐ</p>
+      <h3 class="footer-names">संकेत <span class="heart-beat">❤</span> श्रद्धा</h3>
+      <p class="footer-thanks">धन्यवाद</p>
+      <p class="footer-msg">आपली उपस्थिती हेच आमच्यासाठी सर्वोत्तम आशीर्वाद आहे.</p>
+      <p class="footer-credit">बनवले प्रेमाने — २०२६</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="backToTop" class="back-to-top" aria-label="वर जा"><i class="fa-solid fa-arrow-up"></i></button>
+
+</div><!-- /#mainSite -->
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.1.4/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
